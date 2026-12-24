@@ -1,0 +1,3 @@
+# Research, notebooks, historical Streamlit demo and test tools.
+-c constraints/security.txt
+-e .[dev,demo]
