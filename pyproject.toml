@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
 authors = [
-    { name = "Abdelmalek Abed", email = "rayenmadiouni10@gmail.com" }
+    { name = "Abdelmalek Abed" }
 ]
 keywords = ["atrial-fibrillation", "ecg", "rr-intervals", "deep-learning", "cnn-lstm", "physionet"]
 classifiers = [
